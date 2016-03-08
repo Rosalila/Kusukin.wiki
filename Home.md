@@ -64,7 +64,7 @@ None
 
 ###Returns
 
-* Achievments list
+* Achievment list
 
 * Error array if any
 
