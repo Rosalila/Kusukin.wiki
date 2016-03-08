@@ -1,25 +1,69 @@
-## Kusukin API description
+## get_progress
 
-### save_progress
+*get method*
 
-post method
+###Parameters
 
-**Parameters** json user data to be stored
+None
 
-**Returns** error array, if any
+###Returns
 
-### get_progress
+* Json progress stored
 
-get method
+* Error array if any
 
-**Parameters:** None
+### Example
 
-**Returns** progress json and error array if any
+        $.get("/javascript_api/get_progress",
+          function(data)
+          {
+            game.player1_wins=data["player1_wins"]
+            game.player2_wins=data["player2_wins"]
+          })
 
-### unblock_achievement
+## save_progress
 
-post method
+*post method*
 
-**Parameters:** achievement id
+### Parameters
 
-**Returns:** error array, if any
+* Json user data to be stored
+
+### Returns
+
+* Error array if any
+
+### Example
+
+      $.post("/javascript_api/save_progress",{progress{"player1_wins":game.player1_wins,"player2_wins":game.player2_wins},
+        function(data)
+        {
+          console.log(data)
+        })
+
+## unblock_achievement
+
+*post method*
+
+###Parameters
+
+* Achievement id
+
+###Returns
+
+* Error array if any
+
+
+## get_achievemnts
+
+*get method*
+
+###Parameters
+
+* user id
+
+###Returns
+
+* Error array if any
+
+###Example
