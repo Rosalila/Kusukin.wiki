@@ -1,12 +1,12 @@
 # Javascript games API
 
-This Section describes the methods needed for the javascript games integration: save_progress, get_progress and unlock_achievement. This methods will be used firstly by [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html), but will be integrated with more games later.
+This Section describes the methods needed for the javascript games integration: [save_progress](#save_progress), [get_progress](#get_progress) and [unlock_achievement](#unlock_achievement). This methods will be used firstly by [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html), but will be integrated with more games later.
 
 ## save_progress
 
 ### Overview
 
-This method stores user data for each game such as progress, preferences, scores etc... It works in synergy with [get_progress](#get_progress) which can retrieve later (in other session for example) the data that save_progress stored.
+This method stores user data for each game such as progress, preferences, scores etc... It works in synergy with [get_progress](#get_progress) which can retrieve later (in other session for example) the data that [save_progress](#save_progress) stored.
 
 ### Description
 
@@ -32,11 +32,11 @@ A *post method* that stores a JSON data for each course section for each user.
 
 ### Overview
 
-This method retrieves the data previously stored by save_progress. It will usually be invoked when the game starts so all the progress is reestablished, the user preferences set, the previous scores displayed etc...
+This method will usually be invoked when the game starts so all the progress is reestablished, the user preferences set, the previous scores displayed etc...
 
 ### Description
 
-A *get method* that retrieves the data previously stored by the save_progress method. The data is returned in a JSON map format.
+A *get method* that retrieves the data previously stored by the [save_progress](#save_progress) method. The data is returned in a JSON map format.
 
 ###Parameters
 
@@ -58,7 +58,7 @@ None
             game.current_level=data["current_level"];
           })
 
-## unblock_achievement
+## unlock_achievement
 
 A *post method* that unblocks an achievement for the current user. The achievements will be previously defined in the Kusukin platform by the course creators.
 
