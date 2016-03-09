@@ -21,6 +21,5 @@ The following features are planned to be developed after the first integration:
 * [[API methods description|API Methods]]
 
 * A small game made with Phaser (same engine Guco's remake is using) that demonstrates the how the engine will work.
-
   * [Live game][http://rosalila.github.io/KusukinQuizExample/]
   * [Source code][https://github.com/Rosalila/KusukinQuizExample/blob/master/index.html]. See the api calls used in that game: [get_progress](https://github.com/Rosalila/KusukinQuizExample/blob/master/index.html#L109), [unlock_achievement](https://github.com/Rosalila/KusukinQuizExample/blob/master/index.html#L180) and [save_progress](https://github.com/Rosalila/KusukinQuizExample/blob/master/index.html#L192)
