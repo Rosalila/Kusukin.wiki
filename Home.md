@@ -1,4 +1,4 @@
-#Sumary
+#Overview
 
 [Kusukin](http://kusuk.in/) is an engine for education websites developed by Rosalila Studio. Right now we're working with Coral.hn and [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html). Our first release will be a full code course for children. Coral will provide the overall logistics, [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html) a Javascript interactive game (that is currently migrating to [Phaser](http://phaser.io/), a powerful Javascript game engine) and [Kusukin](http://kusuk.in/) the course engine. We plan to make the first release by the beginning of April. At that time, we intend to have a full functioning API for Guco's javascript game and Coral's mobile app. The faster we have something working, the faster the mobile app and javascript developers will be able to test it and integrate it.
 
