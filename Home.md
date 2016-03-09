@@ -1,12 +1,12 @@
 # Javascript games API
 
-This Section is for the methods needed by the javascript game integration: save_progress, get_progress and unlock_achievement. This functions will be used firstly by Guco, but in the future will be integrated with more games.
+This Section is for the methods needed by the javascript game integration: save_progress, get_progress and unlock_achievement. This methods will be used firstly by Guco, but in the future will be integrated with more games.
 
 ## save_progress
 
 ### Overview
 
-This function stores user data for each game such as progress, preferences, scores etc... This function works in synergy with get_progress which can retrieve later (in other session for example) the data that save_progress stored.
+This method stores user data for each game such as progress, preferences, scores etc... It works in synergy with get_progress which can retrieve later (in other session for example) the data that save_progress stored.
 
 ### Description
 
@@ -32,11 +32,11 @@ A *post method* that stores a JSON data for each course section for each user.
 
 ### Overview
 
-This function retrieves the data previously stored by save_progress. It will usually be invoked when the game starts so all the progress is reestablished, the user preferences set, the previous scores displayed etc...
+This method retrieves the data previously stored by save_progress. It will usually be invoked when the game starts so all the progress is reestablished, the user preferences set, the previous scores displayed etc...
 
 ### Description
 
-A *get method* that retrieves the data previously stored by the save_progress function. The data is returned in a JSON map format.
+A *get method* that retrieves the data previously stored by the save_progress method. The data is returned in a JSON map format.
 
 ###Parameters
 
