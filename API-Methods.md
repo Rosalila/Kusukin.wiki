@@ -60,7 +60,7 @@ None
 
 ## unlock_achievement
 
-A *post method* that unblocks an achievement for the current user. The achievements will be previously defined in the Kusukin platform by the course creators.
+A *post method* that unlocks an achievement for the current user. The achievements will be previously defined in the Kusukin platform by the course creators.
 
 ###Parameters
 
