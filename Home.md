@@ -22,7 +22,7 @@ A *post method* that stores a JSON data for each course section for each user.
 
 ### Example
 
-      $.post("/javascript_api/save_progress",{progress{"player1_wins":game.player1_wins,"player2_wins":game.player2_wins},
+      $.post("/javascript_api/save_progress",{progress{"score":1500,"favorite_color":"red","current_level":10},
         function(data)
         {
           console.log(data["error"])
@@ -53,8 +53,9 @@ None
         $.get("/javascript_api/get_progress",
           function(data)
           {
-            game.player1_wins=data["player1_wins"]
-            game.player2_wins=data["player2_wins"]
+            game.score=data["score"];
+            game.favorite_color=data["favorite_color"];
+            game.current_level=data["current_level"];
           })
 
 ## unblock_achievement
@@ -108,6 +109,5 @@ A *get method* that retrieves the and array of all the achievements unlocked by 
         $.get("/javascript_api/get_achievements", {user_id: user_id},
           function(data)
           {
-            game.player1_wins=data["player1_wins"]
-            game.player2_wins=data["player2_wins"]
+            game.achievements=data["achievements"]
           })
