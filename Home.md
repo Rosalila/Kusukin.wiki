@@ -32,7 +32,7 @@ A *post method* that stores a JSON data for each course section for each user.
 
 ### Overview
 
-This function retrieves the data previously stored by save_progress. It will usually be invoked when the game starts so all the progress is reestablished, the user preferences set, the previous scored displayed etc...
+This function retrieves the data previously stored by save_progress. It will usually be invoked when the game starts so all the progress is reestablished, the user preferences set, the previous scores displayed etc...
 
 ### Description
 
@@ -79,7 +79,7 @@ A *post method* that unblocks an achievement for the current user. The achieveme
 
 # General purpose API
 
-This API will be used by other apps such as websites or mobile apps to communicate with Kusukin. Coral will be first organization to use this API but other organization may also use it in the future.
+This API will be used by other apps such as websites or mobile apps to communicate with Kusukin. Coral will be first organization to use this API but other organizations may also use it in the future.
 
 ## get_achievemnts
 
