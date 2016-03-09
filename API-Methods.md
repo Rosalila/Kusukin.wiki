@@ -6,7 +6,7 @@ This Section describes the methods needed for the javascript games integration: 
 
 ### Overview
 
-This method stores user data for each game such as progress, preferences, scores etc... It works in synergy with get_progress which can retrieve later (in other session for example) the data that save_progress stored.
+This method stores user data for each game such as progress, preferences, scores etc... It works in synergy with [get_progress](#get_progress) which can retrieve later (in other session for example) the data that save_progress stored.
 
 ### Description
 
@@ -25,7 +25,7 @@ A *post method* that stores a JSON data for each course section for each user.
       $.post("/javascript_api/save_progress",{progress{"score":1500,"favorite_color":"red","current_level":10},
         function(data)
         {
-          console.log(data["error"])
+          console.log(data["errors"])
         })
 
 ## get_progress
@@ -75,7 +75,7 @@ A *post method* that unblocks an achievement for the current user. The achieveme
       $.post("/javascript_api/unblock_achievement",{achievement_id: 15},
         function(data)
         {
-          console.log(data["error"])
+          console.log(data["errors"])
         })
 
 # General purpose API
