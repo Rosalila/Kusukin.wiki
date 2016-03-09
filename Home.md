@@ -1,6 +1,6 @@
 #Sumary
 
-[Kusukin](http://kusuk.in/) is an engine for Education websites developed by Rosalila Studio. Right now we're working with Coral.hn and [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html). Our first release will be a full code course for children. Coral will provide the overall logistics, [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html) a javascript interactive game (that is currently beeing remade using [Phaser](http://phaser.io/), a powerful JS game engine) and [Kusukin](http://kusuk.in/) the course engine. We plan to make this first release by the beginning of April. By then we intend to have full functioning API for Guco javascript game and Coral's mobile app. The faster we have something working, the faster the mobile app and javascript developers will be able to test it and integrated it.
+[Kusukin](http://kusuk.in/) is an engine for Education websites developed by Rosalila Studio. Right now we're working with Coral.hn and [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html). Our first release will be a full code course for children. Coral will provide the overall logistics, [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html) a javascript interactive game (that is currently beeing remade using [Phaser](http://phaser.io/), a powerful JS game engine) and [Kusukin](http://kusuk.in/) the course engine. We plan to make the first release by the beginning of April. By then we intend to have full functioning API for [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html) javascript game and Coral's mobile app. The faster we have something working, the faster the mobile app and javascript developers will be able to test it and integrate it.
 
 Integrating work from different teams the first time is usually a dangerous task. That's why we broke down the entire project to the first, minimal and more important functions that Guco and Coral will need from Kusukin. And the result was the the following:
 
@@ -14,7 +14,7 @@ The following features are planned to be developed after the first integration:
 
 * Leaderboards or Rankings
 
-* Feedback ("Did you liked this course?", "Rate this course" etc...)
+* Feedback ("Did you like this course?", "Rate this course" etc...)
 
 #Useful links
 
