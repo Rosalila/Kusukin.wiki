@@ -1,6 +1,6 @@
 # Javascript games API
 
-This Section is for the methods needed by the javascript game integration: save_progress, get_progress and unlock_achievement. This methods will be used firstly by Guco, but in the future will be integrated with more games.
+This Section is for the methods needed by the javascript game integration: save_progress, get_progress and unlock_achievement. This methods will be used firstly by [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html), but will be integrated with more games later.
 
 ## save_progress
 
