@@ -82,7 +82,7 @@ A *post method* that unlocks an achievement for the current user. The achievemen
 
 This API will be used by other apps such as websites or mobile apps to communicate with Kusukin. Coral will be first organization to use this API but other organizations may also use it in the future.
 
-## get_achievemnts
+## get_achievements
 
 ### Overview
 
