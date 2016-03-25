@@ -111,3 +111,47 @@ A *get method* that retrieves the and array of all the achievements unlocked by 
           {
             game.achievements=data["achievements"]
           })
+
+## get_course
+
+### Description
+
+A *get method* that retrieves the and array of all the achievements unlocked by an user in a given course.
+
+###Parameters
+
+* Course id
+
+###Returns
+
+* Name
+
+* Description
+
+* achievements
+
+  * id
+
+  * name
+
+  * description
+
+  * icon
+
+* sections
+
+  * id
+
+  * name
+
+  * video_url
+
+  * content
+
+###Example
+
+        $.get("/javascript_api/get_course", {course_id: 8},
+          function(data)
+          {
+            console.log(data[:name])
+          })
