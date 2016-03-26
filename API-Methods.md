@@ -124,29 +124,29 @@ A *get method* that retrieves data related to a given course.
 
 ###Returns
 
-* *name* Course's name
+* **name** Course's name
 
-* *description* Course's name
+* **description** Course's name
 
-* *achievements*
+* **achievements**
 
-  * *id* Achievement's id
+  * **id** Achievement's id
 
-  * *name* Achievement's name
+  * **name** Achievement's name
 
-  * *description* Achievement's description
+  * **description** Achievement's description
 
-  * *icon* Achievement's icon image in the PNG format
+  * **icon** Achievement's icon image in the PNG format
 
-* *sections*
+* **sections**
 
-  * *id* Section's id
+  * **id** Section's id
 
-  * *name* Section's name
+  * **name** Section's name
 
-  * *video_url* Youtube's video link
+  * **video_url** Youtube's video link
 
-  * *content* Section content in the Markdown format
+  * **content** Section content in the Markdown format
 
 ###Example
 
