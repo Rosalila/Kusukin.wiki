@@ -184,4 +184,4 @@ A *get method* that retrieves data related to a given course.
 
 ###Return Example
 
-(Example)[http://kusuk.in/javascript_api/get_course?course_id=8]
+http://kusuk.in/javascript_api/get_course?course_id=8
