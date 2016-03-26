@@ -120,22 +120,22 @@ A *get method* that retrieves the and array of all the achievements unlocked by 
 ###Return example
 
         {"achievements":
-        [{"id":1,
-	  "name":"Complete the first level!",
-	  "description":"Congratulations! Keep on going and you'll become a Rockstar in no time!",
-"icon":"/attachments/16f075587e02329783c6330aac608866ce532a83/store/0f2b660a86423b3187d05f0abf0802a259a05b3cc36f30859b8239091d62/icon.png"
-	 },
-	 {"id":2,
-	   "name":"Complete 5 levels!",
-	   "description":"Keep up the good work!",
-"icon":"/attachments/4718fc5de919f85634e52e75fd7d0fccafedfb46/store/c3d4b8e552f7c9deb0371b2925acfe67a7eb95f5bac3ff12e8ba063997b0/icon.png"
-	  },
-	 {"id":3,
-	  "name":"Complete all the levels!",
-	  "description":"You are the true master now.",
-"icon":"/attachments/5d0f69b779ad528896144fb141104c1369841c76/store/385cff9793dc2412f3b46fc445beee97b98981d76df0acad977651704f3f/icon.png"
-	 }
-	 ]
+          [{"id":1,
+          "name":"Complete the first level!",
+          "description":"Congratulations! Keep on going and you'll become a Rockstar in no time!",
+          "icon":"/attachments/16f075587e02329783c6330aac608866ce532a83/store/0f2b660a86423b3187d05f0abf0802a259a05b3cc36f30859b8239091d62/icon.png"
+          },
+          {"id":2,
+            "name":"Complete 5 levels!",
+            "description":"Keep up the good work!",
+          "icon":"/attachments/4718fc5de919f85634e52e75fd7d0fccafedfb46/store/c3d4b8e552f7c9deb0371b2925acfe67a7eb95f5bac3ff12e8ba063997b0/icon.png"
+          },
+          {"id":3,
+            "name":"Complete all the levels!",
+            "description":"You are the true master now.",
+          "icon":"/attachments/5d0f69b779ad528896144fb141104c1369841c76/store/385cff9793dc2412f3b46fc445beee97b98981d76df0acad977651704f3f/icon.png"
+          }
+          ]
         }
 
 ## get_course
