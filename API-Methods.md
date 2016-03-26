@@ -94,15 +94,19 @@ A *get method* that retrieves the and array of all the achievements unlocked by 
 
 ###Parameters
 
-* User id
-
-* Course id
+* **email** User's email
 
 ###Returns
 
-* Achievment list
+* **achievements[]**
 
-* Error array if any
+  * **id** Achievement's id
+
+  * **name** Achievement's name
+
+  * **description** Achievement's description
+
+  * **icon** Achievement's icon image in the PNG format
 
 ###Example
 
@@ -120,7 +124,7 @@ A *get method* that retrieves data related to a given course.
 
 ###Parameters
 
-* *course_id*: Course's numeric id provided by the Kusuk.in website web you create it.
+* **course_id**: Course's numeric id provided by the Kusuk.in website web you create it.
 
 ###Returns
 
@@ -128,7 +132,7 @@ A *get method* that retrieves data related to a given course.
 
 * **description** Course's name
 
-* **achievements**
+* **achievements[]**
 
   * **id** Achievement's id
 
@@ -138,7 +142,7 @@ A *get method* that retrieves data related to a given course.
 
   * **icon** Achievement's icon image in the PNG format
 
-* **sections**
+* **sections[]**
 
   * **id** Section's id
 
