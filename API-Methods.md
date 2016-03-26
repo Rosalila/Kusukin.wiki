@@ -116,37 +116,37 @@ A *get method* that retrieves the and array of all the achievements unlocked by 
 
 ### Description
 
-A *get method* that retrieves the and array of all the achievements unlocked by an user in a given course.
+A *get method* that retrieves data related to a given course.
 
 ###Parameters
 
-* Course id
+* *course_id*: Course's numeric id provided by the Kusuk.in website web you create it.
 
 ###Returns
 
-* Name
+* *name* Course's name
 
-* Description
+* *description* Course's name
 
-* achievements
+* *achievements*
 
-  * id
+  * *id* Achievement's id
 
-  * name
+  * *name* Achievement's name
 
-  * description
+  * *description* Achievement's description
 
-  * icon
+  * *icon* Achievement's icon image in the PNG format
 
-* sections
+* *sections*
 
-  * id
+  * *id* Section's id
 
-  * name
+  * *name* Section's name
 
-  * video_url
+  * *video_url* Youtube's video link
 
-  * content
+  * *content* Section content in the Markdown format
 
 ###Example
 
