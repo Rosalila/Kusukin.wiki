@@ -181,3 +181,7 @@ A *get method* that retrieves data related to a given course.
           {
             console.log(data[:name])
           })
+
+###Return Example
+
+(Example)[http://kusuk.in/javascript_api/get_course?course_id=8]
