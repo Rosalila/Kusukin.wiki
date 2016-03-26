@@ -174,9 +174,9 @@ A *get method* that retrieves data related to a given course.
 
   * **content** Section content in the Markdown format
 
-###Example
+###Call Example
 
-        $.get("/javascript_api/get_course", {course_id: 8},
+        $.get("http://kusuk.in/javascript_api/get_course", {course_id: 8},
           function(data)
           {
             console.log(data[:name])
