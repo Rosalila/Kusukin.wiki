@@ -72,7 +72,7 @@ A *post method* that unlocks an achievement for the current user. The achievemen
 
 ###Example
 
-      $.post("/javascript_api/unblock_achievement",{achievement_id: 15},
+      $.post("http://kusuk.in/api/v1/achievements/unlock",{achievement_id: 15},
         function(data)
         {
           console.log(data["errors"])
