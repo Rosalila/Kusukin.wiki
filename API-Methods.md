@@ -197,13 +197,12 @@ A *get method* that retrieves data related to a given course.
 
 ###Call Example
 
-        $.get("http://kusuk.in/api/v1/achievements/", {id:authentication_params["user_id"], user_email:authentication_params["user_email"], user_token:authentication_params["user_token"] },
-          function(data)
-            {
-              console.log(data);
-            }
-          })
+    $.get("/api/v1/courses/get",{course_id:1,user_email:"admin@admin.com", user_token:"m5Jb13z871Hqxd_BZk2_"},
+      function(data)
+      {
+        console.log(data)
+      })
 
 ###Return Example
 
-http://kusuk.in/javascript_api/get_course?course_id=8
+{"course":{"id":1,"name":"Rails for dummies","description":"Testing","category_id":null,"created_at":"2016-03-28T19:03:01.724Z","updated_at":"2016-03-28T19:03:01.724Z","image_uid":null,"user_id":1,"github_clone_link":null},"achievements":[{"course_id":1,"id":1,"created_at":"2016-03-28T21:49:48.553Z","updated_at":"2016-03-29T19:18:09.871Z","name":"You got mail","description":"Testa","icon_id":"d1d810e6a412e476570fb7b9c69a348d09b013a54276bc143ddb1f6ee467"},{"course_id":1,"id":2,"created_at":"2016-04-12T19:47:03.854Z","updated_at":"2016-04-12T19:47:03.854Z","name":"A2","description":"fdsa","icon_id":"a3cab4f7016789d8520bff166baf7317ddc5f5280c4922a8b58c9f1711de"}],"sections":[{"course_id":1,"id":1,"number":1,"videourl":"https://www.youtube.com/v/8I539U5lXWY","content":null,"created_at":"2016-03-28T19:03:01.798Z","updated_at":"2016-03-28T19:03:01.798Z","title":"Install ruby on rails","homework_description":null,"price":null},{"course_id":1,"id":2,"number":2,"videourl":"https://www.youtube.com/v/f9G-W8RLuJ4","content":null,"created_at":"2016-03-28T19:03:01.805Z","updated_at":"2016-03-28T19:03:01.805Z","title":"Arithmetic Operators","homework_description":null,"price":null},{"course_id":1,"id":3,"number":3,"videourl":"https://www.youtube.com/v/JdCyLqmoxOg","content":null,"created_at":"2016-03-28T19:03:01.814Z","updated_at":"2016-03-28T19:03:01.814Z","title":"if - else - elsif","homework_description":null,"price":null}]}
