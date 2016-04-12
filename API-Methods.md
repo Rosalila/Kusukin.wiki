@@ -177,9 +177,11 @@ A *get method* that retrieves data related to a given course.
 ###Call Example
 
         $.get("http://kusuk.in/javascript_api/get_course", {course_id: 8},
+        $.post("http://kusuk.in/api/v1/achievements/unlock",{"achievement_id":1,user_email: game.authentication_params['user_email'], user_token: game.authentication_params['user_token']},
           function(data)
           {
-            console.log(data[:name])
+            console.log(data);
+            console.log("Achievement unlocked!");
           })
 
 ###Return Example
