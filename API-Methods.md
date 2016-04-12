@@ -46,7 +46,7 @@ A *post method* that stores a JSON data for each course section for each user.
 
 ### Return example
 
-{"progress":"{\"Score\":\"2500\"}","status":"success"}
+    {"progress":"{\"Score\":\"2500\"}","status":"success"}
 
 ## progress/get
 
