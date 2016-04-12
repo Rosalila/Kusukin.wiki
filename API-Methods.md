@@ -22,10 +22,11 @@ A *post method* that stores a JSON data for each course section for each user.
 
 ### Example
 
-      $.post("/javascript_api/save_progress",{progress{"score":1500,"favorite_color":"red","current_level":10},
+      $.post("http://kusuk.in/api/v1/progress/save",{"course_id":1,progress:{"current_question":current_question},user_email: game.authentication_params['user_email'], user_token: game.authentication_params['user_token']},
         function(data)
         {
-          console.log(data["errors"])
+          console.log(data)
+          console.log("Stored the current question in Kusukin: "+current_question);
         })
 
 ## get_progress
