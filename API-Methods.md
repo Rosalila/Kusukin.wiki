@@ -133,7 +133,11 @@ A *get method* that retrieves the and array of all the achievements unlocked by 
 ###Return example
         {"achievements":
           [
-            {"id":1,"name":"You got mail", "description":"Testa", "icon":"/attachments/08c0016689239315ed81cc09dfb16f81e02ce043/store/d1d810e6a412e476570fb7b9c69a348d09b013a54276bc143ddb1f6ee467/icon.png"
+            {
+              "id":1,"name":"First achievement!", "description":"You completed 5 levels", "icon":"/attachments/08c0016689239315ed81cc09dfb16f81e02ce043/store/d1d810e6a412e476570fb7b9c69a348d09b013a54276bc143ddb1f6ee467/icon.png"
+            },
+            {
+              "id":2,"name":"Second achievement!", "description":"You completed 10 levels", "icon":"/attachments/08c0016689239315ed81cc09dfb16f81e02ce043/store/d1d810e6a412e476570fb7b9c69a348d09b013a54276bc143ddb1f6ee467/icon2.png"
             }
           ]
         }
