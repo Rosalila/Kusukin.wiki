@@ -44,6 +44,10 @@ A *post method* that stores a JSON data for each course section for each user.
           console.log("Stored the current question in Kusukin: "+current_question);
         })
 
+### Return example
+
+{"progress":"{\"Score\":\"2500\"}","status":"success"}
+
 ## progress/get
 
 ### Overview
