@@ -37,7 +37,7 @@ A *post method* that stores a JSON data for each course section for each user.
 
 ### Example
 
-      $.post("http://kusuk.in/api/v1/progress/save",{"course_id":1,progress:{"current_question":current_question},user_email: game.authentication_params['user_email'], user_token: game.authentication_params['user_token']},
+      $.post("http://kusuk.in/api/v1/progress/save",{"course_id":1,progress:{"Score":2500},user_email: game.authentication_params['user_email'], user_token: game.authentication_params['user_token']},
         function(data)
         {
           console.log(data)
