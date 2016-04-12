@@ -2,7 +2,22 @@
 
 This Section describes the methods needed for the javascript games integration: [save_progress](#save_progress), [get_progress](#get_progress) and [unlock_achievement](#unlock_achievement). This methods will be used firstly by [Guco](http://f1lander.github.io/WirritosLearnCode/roboMision.html), but will be integrated with more games later.
 
-## save_progress
+
+##Sign_in
+
+### Example
+
+        $.post("/api/v1/users/sign_in",{user:{email:"admin@admin.com", password:"admin1234"}},
+        function(data)
+        {
+          console.log(data);
+        })
+
+### Return example
+
+        {user: Object, status: "ok", authentication_token: "m5Jb13z871Hqxd_BZk2_"}
+
+## progress/save
 
 ### Overview
 
@@ -29,7 +44,7 @@ A *post method* that stores a JSON data for each course section for each user.
           console.log("Stored the current question in Kusukin: "+current_question);
         })
 
-## get_progress
+## progress/get
 
 ### Overview
 
@@ -57,7 +72,7 @@ None
             console.log(data);
           })
 
-## unlock_achievement
+## achievements/unlock
 
 A *post method* that unlocks an achievement for the current user. The achievements will be previously defined in the Kusukin platform by the course creators.
 
