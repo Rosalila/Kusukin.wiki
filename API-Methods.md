@@ -94,7 +94,12 @@ A *post method* that unlocks an achievement for the current user. The achievemen
 
 ###Return
 
-{"status":"success","achievement":{"id":1,"course_id":1,"created_at":"2016-03-28T21:49:48.553Z","updated_at":"2016-03-29T19:18:09.871Z","name":"You got mail","description":"Testa","icon_id":"d1d810e6a412e476570fb7b9c69a348d09b013a54276bc143ddb1f6ee467"}}
+    {"status":"success",
+      "achievement":
+      {
+        "id":1, "course_id":1, "created_at":"2016-03-28T21:49:48.553Z", "updated_at":"2016-03-29T19:18:09.871Z", "name":"You got mail", "description":"Testa", "icon_id":"d1d810e6a412e476570fb7b9c69a348d09b013a54276bc143ddb1f6ee467"
+      }
+    }
 
 # General purpose API
 
