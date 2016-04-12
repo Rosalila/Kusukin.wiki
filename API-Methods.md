@@ -51,11 +51,10 @@ None
 
 ### Example
 
-        $.get("http://kusuk.in/api/v1/achievements/", {id:authentication_params["user_id"], user_email:authentication_params["user_email"], user_token:authentication_params["user_token"] },
+        $.get("http://kusuk.in/api/v1/progress/get",{"course_id":1, user_email: game.authentication_params['user_email'], user_token: game.authentication_params['user_token']},
           function(data)
-            {
-              console.log(data);
-            }
+          {
+            console.log(data);
           })
 
 ## unlock_achievement
