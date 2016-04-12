@@ -86,11 +86,11 @@ A *post method* that unlocks an achievement for the current user. The achievemen
 
 ###Example
 
-      $.post("http://kusuk.in/api/v1/achievements/unlock",{achievement_id: 15},
-        function(data)
-        {
-          console.log(data["errors"])
-        })
+      $.post("/api/v1/achievements/unlock",{ achievement_id:1,user_email:"admin@admin.com", user_token:"m5Jb13z871Hqxd_BZk2_"},
+      function(data)
+      {
+        console.log(data)
+      })
 
 # General purpose API
 
