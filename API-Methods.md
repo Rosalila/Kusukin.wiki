@@ -7,7 +7,7 @@ This Section describes the methods needed for the javascript games integration: 
 
 ### Example
 
-        $.post("/api/v1/users/sign_in",{user:{email:"admin@admin.com", password:"admin1234"}},
+        $.post("http:kusuk.in/api/v1/users/sign_in",{user:{email:"admin@admin.com", password:"admin1234"}},
         function(data)
         {
           console.log(data);
@@ -94,7 +94,7 @@ A *post method* that unlocks an achievement for the current user. The achievemen
 
 ###Example
 
-      $.post("/api/v1/achievements/unlock",{ achievement_id:1,user_email:"admin@admin.com", user_token:"m5Jb13z871Hqxd_BZk2_"},
+      $.post("http:kusuk.in/api/v1/achievements/unlock",{ achievement_id:1,user_email:"admin@admin.com", user_token:"m5Jb13z871Hqxd_BZk2_"},
       function(data)
       {
         console.log(data)
@@ -141,7 +141,7 @@ A *get method* that retrieves the and array of all the achievements unlocked by 
 
 ###Call Example
 
-        $.get("/api/v1/achievements",{email:"admin@admin.com", id:1,user_email:"admin@admin.com", user_token:"m5Jb13z871Hqxd_BZk2_"},
+        $.get("http:kusuk.in/api/v1/achievements",{email:"admin@admin.com", id:1,user_email:"admin@admin.com", user_token:"m5Jb13z871Hqxd_BZk2_"},
           function(data)
           {
             console.log(data)
@@ -197,7 +197,7 @@ A *get method* that retrieves data related to a given course.
 
 ###Call Example
 
-    $.get("/api/v1/courses/get",{course_id:1,user_email:"admin@admin.com", user_token:"m5Jb13z871Hqxd_BZk2_"},
+    $.get("http:kusuk.in/api/v1/courses/get",{course_id:1,user_email:"admin@admin.com", user_token:"m5Jb13z871Hqxd_BZk2_"},
       function(data)
       {
         console.log(data)
