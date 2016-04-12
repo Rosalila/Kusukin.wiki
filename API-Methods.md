@@ -76,6 +76,10 @@ None
             console.log(data);
           })
 
+### Return example
+
+    {"progress":"{\"Score\":\"2500\"}"}
+
 ## achievements/unlock
 
 A *post method* that unlocks an achievement for the current user. The achievements will be previously defined in the Kusukin platform by the course creators.
